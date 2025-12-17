@@ -1,18 +1,15 @@
 @echo off
-echo Initializing Git repository...
+echo Configuring Git...
 git init
-echo.
-echo Adding files...
 git add .
-echo.
-echo Committing files...
-git commit -m "Initial commit"
-echo.
-echo Linking remote...
+git commit -m "Force push update"
 git branch -M main
+:: Remove origin if it exists to avoid errors
+git remote remove origin
 git remote add origin https://github.com/opgopi201/StepUp-Shoes-Demo.git
 echo.
-echo Pushing to GitHub...
-git push -u origin main
+echo Pushing to GitHub (Forcing overwrite)...
+git push -u origin main --force
 echo.
 echo Done!
+pause
