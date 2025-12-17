@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StepUp Shoes | Elevate Your Style</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@700;800&family=Roboto:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css?v=2">
+    <link rel="stylesheet" href="css/chat.css?v=2">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="navbar-left">
+                <div class="menu-btn" id="menuBtn">
+                    <span class="material-icons">menu</span>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <a href="#" class="dropdown-item" data-category="all">
+                            <span class="material-icons">border_all</span> All Products
+                        </a>
+                        <div class="dropdown-divider"></div>
+                        <div class="dropdown-category" data-category="men">
+                            <span class="material-icons">hiking</span> Men
+                        </div>
+                        <div class="dropdown-category" data-category="women">
+                            <span class="material-icons">face_3</span> Women
+                        </div>
+                        <div class="dropdown-category" data-category="kids">
+                            <span class="material-icons">child_care</span> Kids
+                        </div>
+                        <div class="dropdown-divider"></div>
+                        <a href="#" class="dropdown-item" data-category="sale">
+                            <span class="material-icons">local_offer</span> Sale
+                        </a>
+                    </div>
+                </div>
+                <a href="#" class="brand-logo">StepUp</a>
+            </div>
+
+            <div class="search-container">
+                <span class="material-icons search-icon">search</span>
+                <input type="text" class="search-bar" id="searchInput" placeholder="Search for shoes, brands...">
+            </div>
+
+            <div class="navbar-right">
+                <div class="navbar-icon" id="darkModeBtn" title="Toggle Dark Mode">
+                    <span class="material-icons">dark_mode</span>
+                </div>
+                <div class="navbar-icon" id="helpIcon" title="Help & Support">
+                    <span class="material-icons">help_outline</span>
+
+                </div>
+                <div class="navbar-icon" id="userIcon">
+                    <span class="material-icons">person_outline</span>
+                    <div class="profile-dropdown" id="profileDropdown">
+                        <div class="profile-option" id="loginBtn">
+                            <span class="material-icons">login</span> Login
+                        </div>
+                        <div class="profile-option" id="signupBtn">
+                            <span class="material-icons">person_add</span> Sign Up
+                        </div>
+                    </div>
+                    <div class="profile-dropdown" id="userDropdown" style="display: none;">
+                        <div class="profile-option" id="profileBtn">
+                            <span class="material-icons">account_circle</span> Profile
+                        </div>
+                        <div class="profile-option" id="logoutBtn">
+                            <span class="material-icons">logout</span> Logout
+                        </div>
+                    </div>
+                </div>
+                <div class="navbar-icon" id="favoritesIcon">
+                    <span class="material-icons">favorite_border</span>
+                </div>
+                <div class="navbar-icon" id="cartIcon">
+                    <span class="material-icons">shopping_bag</span>
+                    <div class="cart-count" id="cartCount">0</div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bubbles" id="heroBubbles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Step Up Your<br>Style Game</h1>
+                <p class="hero-subtitle">Discover the latest collection of premium footwear designed for comfort and
+                    performance.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Shop Now <span class="material-icons">arrow_forward</span></button>
+                    <button class="btn btn-secondary" id="antigravityBtn">Explore <span
+                            class="material-icons">explore</span></button>
+                </div>
+            </div>
+            <div class="hero-carousel">
+                <div class="carousel-container">
+                    <!-- Slides injected by JS -->
+                </div>
+                <div class="carousel-controls">
+                    <div class="carousel-btn prev-btn">
+                        <span class="material-icons">chevron_left</span>
+                    </div>
+                    <div class="carousel-btn next-btn">
+                        <span class="material-icons">chevron_right</span>
+                    </div>
+                </div>
+                <div class="carousel-indicators">
+                    <!-- Indicators injected by JS -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">New Arrivals</h2>
+            <div class="product-grid">
+                <!-- Products injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About StepUp</h3>
+                    <p>We believe that great footwear can take you places. Our mission is to provide premium quality
+                        shoes that combine style, comfort, and durability.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><span class="material-icons">facebook</span></a>
+                        <a href="#" class="social-icon"><span class="material-icons">camera_alt</span></a>
+                        <!-- Instagram alternative -->
+                        <a href="#" class="social-icon"><span class="material-icons">alternate_email</span></a>
+                        <!-- Twitter alternative -->
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Shop Men</a></li>
+                        <li><a href="#">Shop Women</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Customer Care</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Newsletter</h3>
+                    <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" class="newsletter-input" placeholder="Enter your email">
+                        <button type="submit" class="newsletter-btn">Join</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 StepUp Shoes. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Auth Modals -->
+    <div id="authModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeAuthModal"
+                onclick="document.getElementById('authModal').classList.remove('active')">&times;</span>
+            <div id="loginForm">
+                <h2>Login</h2>
+                <form id="loginFormElement">
+                    <div class="form-group">
+                        <label for="loginEmail">Email</label>
+                        <input type="email" id="loginEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Password</label>
+                        <input type="password" id="loginPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Login</button>
+                </form>
+                <div class="modal-footer">
+                    Don't have an account? <a href="#" id="showSignup">Sign up</a>
+                </div>
+            </div>
+            <div id="signupForm" style="display: none;">
+                <h2>Sign Up</h2>
+                <form id="signupFormElement">
+                    <div class="form-group">
+                        <label for="signupName">Name</label>
+                        <input type="text" id="signupName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupEmail">Email</label>
+                        <input type="email" id="signupEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="signupPassword">Password</label>
+                        <input type="password" id="signupPassword" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Sign Up</button>
+                </form>
+                <div class="modal-footer">
+                    Already have an account? <a href="#" id="showLogin">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close-modal" id="closeCartModal"
+                onclick="document.getElementById('cartModal').classList.remove('active')">&times;</span>
+            <h2>Your Shopping Cart</h2>
+            <div class="cart-items" id="cartItems">
+                <div class="empty-cart-msg">Your cart is empty</div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn btn-primary btn-block" id="checkoutBtn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Favorites Modal -->
+    <div id="favoritesModal" class="modal">
+        <div class="modal-content cart-modal-content">
+            <span class="close-modal" id="closeFavoritesModal"
+                onclick="document.getElementById('favoritesModal').classList.remove('active')">&times;</span>
+            <h2>Your Favorites</h2>
+            <div class="cart-items" id="favoritesItems">
+                <div class="empty-cart-msg">No favorites yet</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="productModal" class="modal">
+        <div class="product-modal-content modal-content">
+            <span class="close-modal" id="closeProductModal"
+                onclick="document.getElementById('productModal').classList.remove('active')">&times;</span>
+            <div class="product-modal-body">
+                <div class="product-modal-image">
+                    <img src="" alt="Product Image" id="modalProductImage">
+                </div>
+                <div class="product-modal-info">
+                    <h2 id="modalProductName">Product Name</h2>
+                    <div class="product-price" id="modalProductPrice">$0.00</div>
+                    <div class="product-rating" id="modalProductRating"></div>
+                    <p class="product-description">
+                        Experience ultimate comfort and style with this premium footwear.
+                        Designed for durability and performance, perfect for your daily adventures.
+                    </p>
+                    <div class="product-modal-actions">
+                        <button class="btn btn-secondary" id="modalAddToCartBtn">Add to Cart</button>
+                        <button class="btn btn-primary" id="modalBuyNowBtn">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Address Modal -->
+    <div id="addressModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeAddressModal"
+                onclick="document.getElementById('addressModal').classList.remove('active')">&times;</span>
+            <h2>Shipping Address</h2>
+            <form id="addressForm">
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <input type="text" id="address" required>
+                </div>
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" required>
+                </div>
+                <div class="form-group">
+                    <label for="zipCode">Zip Code</label>
+                    <input type="text" id="zipCode" required>
+                </div>
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <input type="text" id="country" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Save & Continue</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Profile Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeProfileModal"
+                onclick="document.getElementById('profileModal').classList.remove('active')">&times;</span>
+            <h2>My Profile</h2>
+            <div class="profile-details">
+                <p><strong>Name:</strong> <span id="profileName"></span></p>
+                <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                <h3>Shipping Address</h3>
+                <p id="profileAddressBlock">
+                    <!-- Address details will be injected here -->
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Options Menu -->
+    <!-- Favorites Panel -->
+    <div id="favoritesPanel" class="favorites-panel help-panel">
+        <div class="panel-header">
+            <h3>Your Favorites</h3>
+            <span class="material-icons close-panel" id="closeFavoritesPanel">close</span>
+        </div>
+        <div class="panel-content" id="favoritesList"
+            style="padding: 0; overflow-y: auto; max-height: calc(100vh - 80px);">
+            <!-- Favorites injected by JS -->
+            <div style="padding: 24px; text-align: center; color: var(--text-muted);">
+                No favorites yet.
+            </div>
+        </div>
+    </div>
+
+    <!-- Help Options Panel -->
+    <div id="helpSidePanel" class="help-panel">
+        <div class="panel-header">
+            <h3>Help & Support</h3>
+            <span class="material-icons close-panel" id="closeHelpPanel">close</span>
+        </div>
+        <div class="panel-content">
+            <div class="help-card" id="callSupportBtn">
+                <div class="help-icon-wrapper">
+                    <span class="material-icons">call</span>
+                </div>
+                <div class="help-text">
+                    <h4>Call Support</h4>
+                    <p>Speak with our customer care team.</p>
+                </div>
+                <span class="material-icons action-icon">arrow_forward_ios</span>
+            </div>
+            <div class="help-card" id="openChatBtn">
+                <div class="help-icon-wrapper">
+                    <span class="material-icons">smart_toy</span>
+                </div>
+                <div class="help-text">
+                    <h4>Chat with AI</h4>
+                    <p>Get instant answers from our bot.</p>
+                </div>
+                <span class="material-icons action-icon">arrow_forward_ios</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Widget -->
+    <div id="chatWidget" class="chat-widget">
+        <div class="chat-header">
+            <h3>StepUp Assistant</h3>
+            <div class="header-controls">
+                <span class="material-icons clear-chat" id="clearChatBtn" title="Clear Chat">delete_outline</span>
+                <span class="material-icons close-chat" id="closeChatBtn">close</span>
+            </div>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hi there! 👋 I'm your StepUp virtual assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Type a message...">
+            <button id="sendMessageBtn">
+                <span class="material-icons">send</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+    <script src="js/main.js?v=2"></script>
+</body>
+
+</html>
